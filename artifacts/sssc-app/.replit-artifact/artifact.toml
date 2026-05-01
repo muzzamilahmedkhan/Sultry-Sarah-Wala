@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/sssc-app/"
+title = "Sultry Sarah's Social Club"
+version = "1.0.0"
+id = "artifacts/sssc-app"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/sssc-app/" ]
+localPort = 19238
+
+[services.development]
+run = "pnpm --filter @workspace/sssc-app run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/sssc-app", "run", "build" ]
+publicDir = "artifacts/sssc-app/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19238"
+BASE_PATH = "/sssc-app/"

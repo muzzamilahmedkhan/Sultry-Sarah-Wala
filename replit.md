@@ -25,3 +25,15 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - `pnpm --filter @workspace/api-server run dev` — run API server locally
 
 See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details.
+
+## Artifacts
+
+### sssc-app (React + Vite) — `/sssc-app/`
+Sultry Sarah's Social Club — luxury member dashboard pages redesigned from scratch.
+- **Design**: Dark `#0D0A07` bg, gold `#C9A84C` accents, cream `#F0E6D3` text, Framer Motion animations
+- **Fonts**: Playfair Display (headings), Cormorant SC (labels), Montserrat (body)
+- **Pages**: Members Directory, Browse Events, Messages, Achievements, Settings
+- **Source**: `artifacts/sssc-app/src/pages/`
+
+### api-server — `/api/`
+Backend Express 5 server. Currently minimal (health check only).
