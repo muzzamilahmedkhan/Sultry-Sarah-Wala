@@ -6,3 +6,9 @@ id = "R-jca9VqX2ImIiuj73VQO"
 uri = "file://sssc-updated-pages.zip"
 type = "unspecified"
 title = "SSSC Updated Pages"
+
+[[outputs]]
+id = "x08KSyxGyBw9HS1depXnu"
+uri = "file://sssc-complete-site.zip"
+type = "unspecified"
+title = "SSSC Complete Website — All Pages"
